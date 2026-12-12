@@ -10,6 +10,7 @@
     "**/tests/**/*.spec.(ts|js)"
   ],
   "moduleNameMapper": {
-    "@lib/(.*)": "<rootDir>/lib/$1"
+    "^@lib/(.*?)(\\.js)?$": "<rootDir>/lib/$1",
+    "^(\\.{1,2}/.*)\\.js$": "$1"
   }
 }

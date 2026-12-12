@@ -1,5 +1,8 @@
 {
   "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["jest"]
+  },
   "exclude": [
     "../lib/application/",
     "../lib/config/",
